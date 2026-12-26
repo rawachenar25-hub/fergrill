@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fire Grill — شاورما و گریلی تازە</title>
+<meta name="description" content="Fire Grill — شاورما و گریلی تازە. بەخێربێن! پەیوەندی: 0770 136 6134">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root{
+--text:#f5efe6;
+--muted:#b0a291;
+--line:rgba(255,255,255,.12);
+--gold:#ffc247;
+--fire:#ff7a18;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+html, body{height:100%}
+
+body{
+font-family:'Vazirmatn','Segoe UI',Tahoma,sans-serif;
+color:var(--text);
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:48px 20px;
+position:relative;
+background:#0a0807 url('https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat fixed;
+-webkit-font-smoothing:antialiased;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+inset:0;
+background:
+radial-gradient(720px 520px at 50% 30%, rgba(0,0,0,.30), rgba(0,0,0,.82) 78%),
+linear-gradient(180deg, rgba(10,8,7,.50), rgba(10,8,7,.92));
+z-index:0;
+}
+
+.card{
+position:relative;
+z-index:1;
+width:min(440px,100%);
+background:rgba(20,15,11,.90);
+border:1px solid var(--line);
+border-radius:26px;
+padding:3rem 2rem 2.2rem;
+text-align:center;
+box-shadow:0 30px 70px -28px rgba(0,0,0,.95);
+}
+
+.card::before{
+content:'';
+position:absolute;
+top:0; left:50%;
+transform:translateX(-50%);
+width:80px; height:3px;
+border-radius:0 0 4px 4px;
+background:linear-gradient(90deg, transparent, var(--fire), var(--gold), var(--fire), transparent);
+}
+
+.brand{
+font-family:'Bebas Neue',sans-serif;
+font-size:3.6rem;
+letter-spacing:.06em;
+line-height:1;
+color:#ffd08a;
+text-shadow:0 2px 24px rgba(255,122,24,.4);
+}
+
+.brand .g{color:#ff8a2b}
+
+.kicker{
+color:var(--muted);
+font-size:.9rem;
+letter-spacing:.2em;
+text-transform:uppercase;
+margin-top:.55rem;
+font-weight:500;
+}
+
+.welcome{
+margin:1.6rem auto 2.2rem;
+max-width:34ch;
+color:#d9cabb;
+font-size:1rem;
+line-height:2;
+}
+
+.links{
+display:flex;
+flex-direction:column;
+gap:.95rem;
+}
+
+.btn{
+display:flex;
+align-items:center;
+gap:1rem;
+padding:1.15rem 1.3rem;
+border-radius:16px;
+text-decoration:none;
+color:var(--text);
+font-size:1rem;
+font-weight:500;
+background:rgba(255,255,255,.05);
+border:1px solid var(--line);
+transition:background .18s ease, transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+
+.btn:hover{
+background:rgba(255,255,255,.10);
+border-color:rgba(255,122,24,.45);
+transform:translateY(-3px);
+box-shadow:0 14px 30px -18px rgba(255,110,0,.8);
+}
+
+.btn .ic{
+width:38px;
+height:38px;
+border-radius:10px;
+display:grid;
+place-items:center;
+flex-shrink:0;
+background:rgba(255,122,24,.10);
+border:1px solid rgba(255,122,24,.28);
+color:var(--gold);
+transition:background .18s ease, border-color .18s ease, color .18s ease;
+}
+
+.btn:hover .ic{
+background:rgba(255,122,24,.20);
+border-color:rgba(255,122,24,.55);
+color:#ffd08a;
+}
+
+.btn .ic svg{
+width:20px;
+height:20px;
+display:block;
+}
+
+.btn .lb{
+flex:1;
+text-align:left;
+direction:ltr;
+font-family:'Vazirmatn','Segoe UI',sans-serif;
+letter-spacing:.01em;
+}
+
+.btn .ar{
+color:var(--muted);
+font-size:1rem;
+opacity:.55;
+transition:opacity .18s ease, transform .18s ease, color .18s ease;
+}
+
+.btn:hover .ar{
+opacity:1;
+color:#ffd08a;
+transform:translateX(-4px);
+}
+
+/* Menu button stands out */
+.btn.primary{
+background:linear-gradient(135deg,#ff9a2e,#ff5a00);
+border-color:#ff7a18;
+color:#1a0d04;
+font-weight:700;
+box-shadow:0 12px 30px -14px rgba(255,90,0,.95);
+}
+
+.btn.primary:hover{
+background:linear-gradient(135deg,#ffa83f,#ff6a10);
+box-shadow:0 18px 40px -16px rgba(255,90,0,1);
+}
+
+.btn.primary .ic{
+background:rgba(0,0,0,.18);
+border-color:rgba(0,0,0,.20);
+color:#1a0d04;
+}
+
+.btn.primary:hover .ic{
+background:rgba(0,0,0,.26);
+border-color:rgba(0,0,0,.30);
+color:#1a0d04;
+}
+
+.btn.primary .ar{
+color:#1a0d04;
+opacity:.7;
+}
+
+.btn.primary:hover .ar{
+color:#1a0d04;
+opacity:1;
+}
+
+.divider{
+display:flex;
+align-items:center;
+gap:.8rem;
+margin:2.4rem 0 1.4rem;
+color:var(--muted);
+font-size:.75rem;
+letter-spacing:.18em;
+text-transform:uppercase;
+}
+
+.divider::before,
+.divider::after{
+content:'';
+flex:1;
+height:1px;
+background:var(--line);
+}
+
+.foot{
+font-size:.8rem;
+color:var(--muted);
+letter-spacing:.02em;
+line-height:1.9;
+}
+
+@media (prefers-reduced-motion: reduce){
+*{transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<main class="card">
+
+<h1 class="brand">Fire <span class="g">Grill</span></h1>
+<p class="kicker">شاورما · گریل · تازە</p>
+
+<p class="welcome">
+بەخێربێن بۆ <strong>Fire Grill</strong> — شاورما و گریلی تازە،
+بە دڵ و بە تام بۆ ئێوە ئامادە دەکرێت. هیوادارین بە دڵخۆشی
+چێژ لە خواردنەکەمان ببینن.
+</p>
+
+<nav class="links" aria-label="Links">
+
+<!-- 1) Menu -->
+<a class="btn primary" href="https://firegrill-menu.vercel.app" id="menuLink" target="_blank" rel="noopener">
+<span class="ic" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 6h16"/>
+<path d="M4 12h16"/>
+<path d="M4 18h16"/>
+</svg>
+</span>
+<span class="lb">Menu</span>
+<span class="ar">←</span>
+</a>
+
+<!-- 2) Phone -->
+<a class="btn" href="tel:07701366134">
+<span class="ic" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+</svg>
+</span>
+<span class="lb">Phone Number</span>
+<span class="ar">←</span>
+</a>
+
+<!-- 3) Location -->
+<a class="btn" href="https://maps.app.goo.gl/v4giuWVAZ18NhJZ77?g_st=ic" target="_blank" rel="noopener">
+<span class="ic" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+<circle cx="12" cy="10" r="3"/>
+</svg>
+</span>
+<span class="lb">Location</span>
+<span class="ar">←</span>
+</a>
+
+<!-- 4) TikTok -->
+<a class="btn" href="https://www.tiktok.com/@fire.grill75?_r=1&_t=ZS-9CYGh2b8D9F" target="_blank" rel="noopener">
+<span class="ic" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="currentColor">
+<path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-1.84-2.48V9.77a5.7 5.7 0 1 0 4.93 5.65V8.87a7.35 7.35 0 0 0 4.3 1.38V7.16a4.3 4.3 0 0 1-3.24-1.34z"/>
+</svg>
+</span>
+<span class="lb">TikTok</span>
+<span class="ar">←</span>
+</a>
+
+</nav>
+
+<div class="divider">Fire Grill</div>
+
+<p class="foot">© <span id="year">2026</span> Fire Grill · شاورما و گریلی تازە</p>
+
+</main>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const MENU_URL = "https://firegrill-menu.vercel.app";
+</script>
+
+</body>
+</html>
